@@ -28,25 +28,21 @@ I build responsive, elegant, and user-centered web experiences with a strong foc
 
 ## 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <p>
-        I'm a developer focused on building <strong>clean, practical, and user-friendly digital experiences</strong>. I enjoy transforming ideas into responsive products that are both functional and visually polished.
-      </p>
-      <ul>
-        <li>🔭 Currently working on <strong>Something Interesting</strong></li>
-        <li>🌱 Currently learning <strong>Backend Development</strong></li>
-        <li>🤝 Open to collaborating on <strong>Development Projects</strong></li>
-        <li>💡 Interested in <strong>Competitive Programming</strong> and continuous growth</li>
-        <li>📚 Exploring modern tools, frameworks, and engineering best practices</li>
-      </ul>
-    </td>
-    <td width="40%" valign="top" align="center">
-      <img src="./coder.gif" width="260" alt="Coder illustration" />
-    </td>
-  </tr>
-</table>
+<p>
+  I'm a developer focused on building <strong>clean, practical, and user-friendly digital experiences</strong>. I enjoy transforming ideas into responsive products that are both functional and visually polished.
+</p>
+
+<ul>
+  <li>🔭 Currently working on <strong>Something Interesting</strong></li>
+  <li>🌱 Currently learning <strong>Backend Development</strong></li>
+  <li>🤝 Open to collaborating on <strong>Development Projects</strong></li>
+  <li>💡 Interested in <strong>Competitive Programming</strong> and continuous growth</li>
+  <li>📚 Exploring modern tools, frameworks, and engineering best practices</li>
+</ul>
+
+<p align="center">
+  <img src="./coder.gif" width="260" alt="Coder illustration" />
+</p>
 
 ---
 
